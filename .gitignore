@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Ortamlar
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Veri (cache) — klasör kalsın, içerik commitlenmesin
+data/*
+!data/.gitkeep
+*.parquet
+
+# KDE klasör meta dosyası
+.directory
